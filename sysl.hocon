@@ -8,18 +8,18 @@
 // This is the block a *consumer* writes to reach it:
 //
 //     dependencies {
-//       ogol { git = "github.com/sysl-lang/ogol", version = "0.3.5" }
+//       ogol { git = "github.com/sysl-lang/ogol", version = "0.3.6" }
 //     }
 //
 // The coordinate names the package, `ogol`; the module a program imports is `sh.sysl.ogol`.
 
 package {
   name    = "ogol"
-  version = "0.3.5"
+  version = "0.3.6"
 
-  // **The oldest compiler this builds with.** The sources index a `Buf` as `x[i]`, which 0.9.0
-  // made the only spelling.
-  sysl = "0.9.0"
+  // **The oldest compiler this builds with.** The sources call `println`, which 0.19.0 made the
+  // name of the printing function.
+  sysl = "0.19.0"
 }
 
 // **The reader is `sh.sysl.parsing`'s, not this package's.** A byte cursor, a span, a line-start

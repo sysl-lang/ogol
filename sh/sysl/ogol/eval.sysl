@@ -400,7 +400,7 @@ private builtin(i: &Ogol, name: string, args: &Buf[&Expr]) -> Result[Value, Faul
             var line = render(v)
 
             i.out.push(line)
-            if !i.quiet then print(line)
+            if !i.quiet then println(line)
 
             Ok(Nothing)
 

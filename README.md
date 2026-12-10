@@ -112,7 +112,7 @@ that at the point of the mistake.
 
 ```
 dependencies {
-  ogol { git = "github.com/sysl-lang/ogol", version = "0.3.5" }
+  ogol { git = "github.com/sysl-lang/ogol", version = "0.3.6" }
 }
 ```
 
@@ -123,7 +123,7 @@ var i = ogol()
 
 run(i, "print 6 * 7") match
     Ok(_) -> ()
-    Err(f) -> print(describe(f))
+    Err(f) -> println(describe(f))
 ```
 
 An interpreter is a value and carries the session: procedures and variables set by one call to `run`

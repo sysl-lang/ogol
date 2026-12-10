@@ -55,13 +55,13 @@ session(i: &Ogol, cursor: *Iterate[string])
             Ok(v) ->
                 v match
                     Nothing -> ()
-                    _ -> print(render(v))
+                    _ -> println(render(v))
             Err(f) ->
                 f match
                     More -> pending = src
-                    _ -> print(report(f, source_of("<console>", src)))
+                    _ -> println(report(f, source_of("<console>", src)))
 
         prints(if pending == "" then "ogol> " else ".... ")
 
-    print("")
+    println("")
 end session
